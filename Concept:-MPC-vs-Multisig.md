@@ -1,0 +1,1 @@
+https://squads.so/blog/mpc-wallets-risks-vs-multisig
