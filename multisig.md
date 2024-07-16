@@ -1,0 +1,1 @@
+# [Squads](https://squads.so)
